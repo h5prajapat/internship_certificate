@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Official InternIO certificate record for INIO-2026-000016.">
+  <title>InternIO Certificate Verification | INIO-2026-000016</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./">Certificate Record Portal</a>
+    <span class="tag">INTERNIO • CERTIFICATE VERIFICATION</span>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <p class="eyebrow">CERTIFICATE LOOKUP</p>
+      <h1>Certificate record</h1>
+      <p class="intro">Check the details recorded for this certificate using its unique ID.</p>
+    </section>
+
+    <section class="search panel" aria-label="Certificate search">
+      <label for="certificateId">Certificate ID</label>
+      <div class="search-row">
+        <input id="certificateId" value="INIO-2026-000016" autocomplete="off">
+        <button id="verifyButton" type="button">View record</button>
+      </div>
+      <p class="hint">Try: INIO-2026-000016</p>
+      <p id="searchMessage" class="message" role="status"></p>
+    </section>
+
+    <section id="record" class="record panel">
+      <div class="record-head">
+        <div>
+          <p class="eyebrow">CERTIFICATE RECORD FOUND</p>
+          <h2>Harshit Prajapat</h2>
+          <p class="subheading">Python Programming Training</p>
+        </div>
+        <span class="status">VERIFIED<br><small>Issuer record matched</small></span>
+      </div>
+
+      <div class="details">
+        <div><span>Certificate ID</span><strong>INIO-2026-000016</strong></div>
+        <div><span>Organization named on certificate</span><strong>InternIO</strong></div>
+        <div><span>Training</span><strong>Python Programming Training</strong></div>
+        <div><span>Start date</span><strong>15 May 2026</strong></div>
+        <div><span>End date</span><strong>30 June 2026</strong></div>
+        <div><span>Duration (as printed)</span><strong>45 Days</strong></div>
+        <div><span>Issue date</span><strong>06 July 2026</strong></div>
+        <div><span>Issuer name (as printed)</span><strong>Amar Singh</strong></div>
+      </div>
+
+      <div class="certificate">
+        <h3>Certificate image</h3>
+        <p class="hint">Image supplied by the certificate holder.</p>
+        <img src="assets/certificate.webp" alt="Certificate image supplied by the certificate holder">
+      </div>
+    </section>
+
+    <section class="qr-panel panel">
+      <div>
+        <p class="eyebrow">QR CODE</p>
+        <h2>Generate your record QR</h2>
+        <p class="hint">After publishing this website, open its public URL. The QR below will point to this exact record page.</p>
+        <button id="downloadQr" type="button" class="secondary">Download QR code</button>
+        <p id="qrUrl" class="url"></p>
+      </div>
+      <div id="qrcode" aria-label="QR code for this record"></div>
+    </section>
+
+    <footer>
+      <p>InternIO • Innovation & Opportunities. For certificate-record enquiries, contact InternIO through its official channels.</p>
+    </footer>
+  </main>
+</body>
+</html>
